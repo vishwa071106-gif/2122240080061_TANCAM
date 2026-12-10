@@ -29,11 +29,5 @@ To create a 3D shaft model using 3DEXPERIENCE software by applying sketching and
 ## 4. Output Image
 
 **Insert the final 3D shaft model screenshot below.**
-
-
-## 5. Google Drive Link
-
-**Project File Link:** [Paste Google Drive Link Here]
-
-## 6. Result
+## 5. Result
 Thus, the 3D shaft model was successfully created using 3DEXPERIENCE software by applying the required sketching and solid modelling features.
