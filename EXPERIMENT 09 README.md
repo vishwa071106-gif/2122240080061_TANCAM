@@ -34,27 +34,9 @@ To perform a structural analysis of a cantilever beam using 3DEXPERIENCE softwar
 
 **Insert the simulation screenshots below.**
 
-- 3D Cantilever Beam Model:
-  
-  [Insert Image Here]
 
-- Mesh Generation:
-  
-  [Insert Image Here]
 
-- Stress Distribution:
-  
-  [Insert Image Here]
 
-- Total Displacement / Deformation:
-  
-  [Insert Image Here]
 
-## 5. Google Drive Link
-
-**Project File Link:** [Paste Google Drive Link Here]
-
-**Simulation Results Link:** [Paste Google Drive Link Here]
-
-## 6. Result
+## 5. Result
 Thus, the cantilever beam simulation was successfully performed using 3DEXPERIENCE software. The stress distribution, displacement and deformation of the beam under the applied load were analysed using the finite element analysis method.
