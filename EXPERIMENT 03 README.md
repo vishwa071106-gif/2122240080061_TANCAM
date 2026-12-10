@@ -31,9 +31,5 @@ To create a 3D solid model using the Sweep feature in 3DEXPERIENCE software by m
 **Insert the final 3D sweep model screenshot below.**
 
 
-## 5. Google Drive Link
-
-**Project File Link:** [Paste Google Drive Link Here]
-
-## 6. Result
+## 5. Result
 Thus, the 3D model was successfully created using the Sweep feature in 3DEXPERIENCE software by moving a 2D profile along a predefined path.
