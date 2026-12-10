@@ -26,11 +26,8 @@ To create a 3D solid model using the Pad feature in 3DEXPERIENCE software by con
 
 **Insert the final 3D model screenshot below.**
 
-![Output Image](output-image-placeholder)
 
-## 5. Google Drive Link
 
-**Project File Link:** [Paste Google Drive Link Here]
 
-## 6. Result
+## 5. Result
 Thus, the 2D sketch was successfully converted into a 3D solid model using the Pad feature in 3DEXPERIENCE software.
