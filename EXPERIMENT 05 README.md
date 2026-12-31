@@ -28,7 +28,7 @@ To create and assemble different shaft components using 3DEXPERIENCE software by
 12. Verify the completed shaft assembly and save the project.
 
 ## 4. Output Image
-
-**Insert the final 3D shaft assembly screenshot below.**
+<img width="1600" height="676" alt="image" src="https://github.com/user-attachments/assets/9571797c-5588-4154-ad28-0887c1333f6f" />
+https://drive.google.com/file/d/18tum3dq_8F-ti5JF7fuXausfimFhiXBE/view?usp=drive_link
 ## 5. Result
 Thus, the shaft components were successfully designed and assembled using 3DEXPERIENCE software by applying suitable assembly constraints and positioning techniques.
