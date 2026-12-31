@@ -29,7 +29,8 @@ To design and assemble a Geneva wheel mechanism using 3DEXPERIENCE software to d
 
 ## 4. Output Image
 
-**Insert the final Geneva wheel assembly screenshot below.**
+<img width="1615" height="803" alt="image" src="https://github.com/user-attachments/assets/57285486-097b-4e70-b310-36ff11cb2547" />
+
 
 
 ## 5. Result
