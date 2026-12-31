@@ -28,7 +28,8 @@ To create a 3D solid model using the Sweep feature in 3DEXPERIENCE software by m
 
 ## 4. Output Image
 
-**Insert the final 3D sweep model screenshot below.**
+<img width="1600" height="676" alt="image" src="https://github.com/user-attachments/assets/3996b721-befd-43bf-9902-0ba26fb55ba1" />
+https://drive.google.com/file/d/18tum3dq_8F-ti5JF7fuXausfimFhiXBE/view?usp=drive_link
 
 
 ## 5. Result
