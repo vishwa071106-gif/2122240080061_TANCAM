@@ -27,7 +27,8 @@ To create a 3D wheel model using surface modelling techniques in 3DEXPERIENCE so
 11. Complete the surface model and save the project.
 
 ## 4. Output Image
-<img width="1600" height="669" alt="image" src="https://github.com/user-attachments/assets/d1b1788d-18d1-4fdf-b092-4071f8cc0223" />
+<img width="1917" height="782" alt="Screenshot 2026-12-10 140556" src="https://github.com/user-attachments/assets/f0fdd1a4-5471-49fa-aa7a-ea096f67f5b2" />
+
 https://drive.google.com/file/d/1tSE9VeSEqovv7Cq6QmlNDwaQwdDg-ls0/view?usp=drive_link
 
 
