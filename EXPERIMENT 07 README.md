@@ -30,6 +30,7 @@ To create a 3D nozzle model using surface modelling techniques in 3DEXPERIENCE s
 
 ## 4. Output Image
 
-**Insert the final 3D nozzle surface model screenshot below.**
+<img width="1917" height="782" alt="Screenshot 2026-12-10 140628" src="https://github.com/user-attachments/assets/2926040b-4913-401b-beae-ccc9d2cef67a" />
+
 ## 5. Result
 Thus, the 3D nozzle model was successfully created using surface modelling techniques in 3DEXPERIENCE software.
