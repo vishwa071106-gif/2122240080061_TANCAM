@@ -31,7 +31,8 @@ To create a 3D drill model using 3DEXPERIENCE software by applying sketching, so
 
 ## 4. Output Image
 
-**Insert the final 3D drill model screenshot below.**
+![Uploading Screenshot 2026-12-10 130355.png…]()
+
 
 ## 5. Result
 Thus, the 3D drill model was successfully created using sketching and solid modelling features in 3DEXPERIENCE software.
