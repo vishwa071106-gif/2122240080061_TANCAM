@@ -31,7 +31,8 @@ To create a 3D drill model using 3DEXPERIENCE software by applying sketching, so
 
 ## 4. Output Image
 
-![Uploading Screenshot 2026-12-10 130355.png…]()
+<img width="1917" height="793" alt="Screenshot 2026-12-10 130355" src="https://github.com/user-attachments/assets/ecf0a6af-4ea5-47c7-95e8-c3f41acab6ca" />
+
 
 
 ## 5. Result
